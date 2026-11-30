@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Acceso retirado</title>
+<style>
+  html,body{margin:0;height:100%;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#0c1a31;color:#fff}
+  main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 24px;box-sizing:border-box}
+  .ic{width:76px;height:76px;border-radius:22px;background:#1f3c69;display:grid;place-items:center;margin-bottom:22px}
+  h1{font-size:26px;margin:0 0 10px}p{font-size:17px;line-height:1.5;color:#c8d3de;max-width:420px;margin:0}
+</style></head>
+<body><main>
+  <div class="ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#f3d06e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+  <h1>Acceso retirado</h1>
+  <p>Esta dirección de CASUR Maps ya no está disponible. Si necesita acceso, solicítelo al administrador del Departamento de Negocios de Caña.</p>
+</main>
+<script>
+  // Si quedaba la app anterior en este teléfono: se instala el service worker de retiro, que la borra.
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./service-worker.js').catch(() => {});
+</script>
+</body></html>
